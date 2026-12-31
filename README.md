@@ -16,10 +16,6 @@ A 24x7 **Retrieval-Augmented Generation (RAG)** customer support chatbot built u
 2. **Abu Dhabi Office Timings:** Confirms the Abu Dhabi office is closed on Sundays and open **Monday to Saturday, 9:00 AM to 6:00 PM GST**, with brochure citations.
 3. **Out-of-Scope & Anti-Hallucination Check:** Tested with a prompt asking for a `20% Eid discount` and free swimming pool membership for a Dubai Palm Jumeirah villa -> cleanly refused without hallucinating and escalated to the official Abu Dhabi team (`+971 50 999 4411` / `support@alnoorproperties.ae`).
 
-## Live App & Demo
-- **Live Chatbot App:** *(Add your published Dify chatbot URL in the repository About -> Website field for one-click recruiter testing)*
-- Also showcased in the end-to-end UAE Automation & AI demo walkthrough.
-
 ## Screenshots
 ### Dify Studio Orchestration, Knowledge Base & Guardrail Tests
 ![Dify Studio Orchestration and Tests](Dify-Studio.jpg)
